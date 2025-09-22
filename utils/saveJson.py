@@ -1,5 +1,7 @@
 import json
 import os
+import hashlib
+
 
 def guardar_diccionario(datos, nombre_archivo):
     try:
